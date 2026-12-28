@@ -202,7 +202,7 @@ kbd{background:var(--bg);border:1px solid var(--line);border-bottom-width:2px;bo
   </div>
 
   <div class="footer">
-    Baza <b>reanimasiya_261223_135419.pdf</b> faylı əsasında hazırlanıb (Anesteziologiya, İntensiv terapiya və Reanimatologiya).
+    Baza <b>Anesteziologiya, İntensiv terapiya və Reanimatologiya</b> üzrə 50 imtahan sualı (#13, #17, #20, #23, #32, #36, #41 lakonikləşdirilmiş) əsasında hazırlanıb.
     Təkrar alqoritmi dinamikdir və ardıcıl eyni sualların dövr etməsi (loop) aşkarlandıqda intervalı avtomatik genişləndirir. Proqres <b>localStorage</b>-da saxlanılır.
   </div>
 </div>
@@ -285,9 +285,9 @@ const CARDS = [
   },
   {
     id: 13, topic: "Anesteziologiya",
-    q: "Xəstəyə ümumi anesteziya fonunda keysəriyyə əməliyyatı aparılacaq. Hansı qeyri-inhalyasion anestetik seçilməlidir?",
-    short: "Ümumi anesteziya altında keysəriyyə əməliyyatı zamanı qeyri-inhalyasion anestetik kimi tiopental natrium seçilməlidir.",
-    long: "Keysəriyyə əməliyyatının induksiyasında tiopental natrium uzun illərdir klassik 'qızıl standart' sayılır. O, sürətli induksiya yaradır, plasentar baryeri nisbətən az keçdiyi üçün dölə minimal depressiv təsir göstərir, uterus tonusunu zəiflətmir və ana hemodinamikasını stabil saxlayır. Propofol hipotenziya və döl depressiyası, benzodiazepinlər yenidoğanda tənəffüs depressiyası, ketamin isə hipertenziya yaratdığı üçün standart seçim deyil."
+    q: "Ümumi anesteziyanın komponentlərinə nə aiddir?",
+    short: "5 əsas komponent: hipnoz/amneziya, analgeziya, miorelaksasiya, neyrovegetativ müdafiə və həyati funksiyaların dəstəklənməsi.",
+    long: "Müasir çoxkomponentli ümumi anesteziya beş elementdən ibarətdir: hipnotiklərlə (propofol, tiopental, sevofluran) təmin edilən huşun itməsi və amneziya, opioidlər və ya regional blokada ilə aparılan analgeziya, miorelaksantlarla (süksinilxolin, rokuronium) əldə olunan əzələ atoniyası, M-xolinolitiklər və adekvat analgeziya ilə neyrovegetativ müdafiə, həmçinin hava yolu, ASV və hemodinamikanın stabilləşdirilməsini əhatə edən həyati funksiyaların dəstəklənməsi."
   },
   {
     id: 14, topic: "Anesteziologiya",
@@ -309,9 +309,9 @@ const CARDS = [
   },
   {
     id: 17, topic: "Anesteziologiya",
-    q: "Yerli anesteziyanın ağırlaşmaları, profilaktika və müalicəsi necədir?",
-    short: "Ağırlaşmalar: sistem toksiklik (LAST), allergiya, hematoma, sinir zədəsi, vazovagal reaksiya. Profilaktika: düzgün doza, aspirasiya testi, yavaş yeridilmə. Müalicə: O2, qıcolma əleyhinə terapiya, lipid emulsiya.",
-    long: "Yerli anesteziyanın ən təhlükəli ağırlaşması ağızda keyimə, qıcolma, aritmiya və ürək dayanması ilə gedən lokal anesteziklərin sistem toksikliyidir (LAST); bundan başqa allergik reaksiyalar, hematoma, infeksiya, sinir zədələnməsi, vazovagal sinkop və adrenalinə bağlı taxikardiya yarana bilər. Profilaktika üçün doza dəqiq hesablanmalı, damar daxilinə düşməmək üçün aspirasiya testi aparılmalı və dərman yavaş yeridilməlidir. LAST zamanı inyeksiya dərhal dayandırılır, 100% O2 verilir, qıcolma benzodiazepinlərlə aradan qaldırılır və 20%-li lipid emulsiya (intralipid 1,5 ml/kq bolus) tətbiq edilir."
+    q: "Spinal anesteziyanın ağırlaşmaları, profilaktika və müalicəsi.",
+    short: "Ağırlaşmalar: hipotenziya, bradikardiya, total spinal blok, postpunksion baş ağrısı, hematoma, infeksiya. Profilaktika: aseptika, preload, 25G–27G iynə. Müalicə: kristalloid, vazopressor, atropin, kofein/blood patch.",
+    long: "Erkən ağırlaşmalara hipotenziya, bradikardiya, ürəkbulanma, total spinal blok, hematoma və sinir zədəsi; gecikmişə isə postpunksion baş ağrısı, sidik ləngiməsi, meningit və abses aiddir. Profilaktika üçün aseptikaya əməl edilir, əks göstərişlər istisna olunur, kristalloidlə preload/koload aparılır və nazik karandaş uclu (25G–27G) iynə seçilir. Hipotenziya kristalloid və vazopressorla (efedrin/fenilefrin), bradikardiya atropinlə, baş ağrısı maye, kofein və ya epidural blood patch ilə, total spinal blok isə 100% O2 və ASV ilə müalicə olunur."
   },
   {
     id: 18, topic: "Anesteziologiya",
@@ -327,9 +327,9 @@ const CARDS = [
   },
   {
     id: 20, topic: "Anesteziologiya",
-    q: "Xəstədə ağız dəhlizinin travması, hematoma olan halda traxeyanın intubasiyasının hansı üsulla aparılmasına üstünlük verərdiniz?",
-    short: "Üstünlük verilən üsul fiberoptik nəzarət altında nazotraxeal intubasiyadır.",
-    long: "Ağız dəhlizinin travması və hematoması zamanı orotraxeal intubasiya qanaxmanı və hematomanı böyüdə, görünüşü pisləşdirərək travmanı dərinləşdirə bilər. Nazal yol ağız boşluğundan yan keçdiyi üçün oyanıq vəziyyətdə, yerli anesteziya və minimal sedasiya ilə fiberoptik bronxoskopla nazotraxeal intubasiya ən təhlükəsiz və nəzarətli üsuldur. Burun selikli qişasına vazokonstriktor tətbiq olunur və qanaxmanın olmadığı tərəf seçilir; bu üsul mümkün deyilsə təcili cərrahi hava yolu (krikotireotomiya/traxeostomiya) açılır."
+    q: "Ağız və çənənin travması olan halda traxeyanın intubasiyasının hansı üsulla aparılmasına üstünlük verərdiniz?",
+    short: "Ən təhlükəsiz üsul fibrobronxoskopla intubasiyadır; alternativ: nazotraxeal intubasiya, uğursuzluqda və ya qırtlaq travmasında cərrahi hava yolu.",
+    long: "Ağız açılması məhdudluğu, çənə sınığı, hematoma və ödem hallarında ən təhlükəsiz üsul spontan tənəffüs və yerli anesteziya altında fibrobronxoskopla intubasiyadır. Ağız boşluğu travmalarında nazotraxeal intubasiya da seçilə bilər (burun/kəllə əsası sınığı və koaqulopatiyada əks göstərişdir). Qırtlaq travması, massiv qanaxma və ya uğursuz intubasiya zamanı isə təcili cərrahi hava yolu (konikotomiya/traxeostomiya) açılır."
   },
 
   // İNTENSİV TERAPİYA (21-40)
@@ -347,9 +347,9 @@ const CARDS = [
   },
   {
     id: 23, topic: "İntensiv terapiya",
-    q: "Uşaqda Kvinke ödemi qeyd edilirsə tənəffüs yollarının keçiriciliyi hansı metodla bərpa olunmalıdır?",
-    short: "Uşaqda Kvinke ödemi zamanı ilk növbədə erkən endotraxeal intubasiya aparılır; mümkün olmadıqda iynə konikotomiyası və ya traxeostomiya icra edilir.",
-    long: "Uşaqlarda Kvinke ödemi qırtlağı sürətlə şişirsə də, ilk seçim həmişə qeyri-cərrahi üsul olan erkən endotraxeal intubasiyadır və bu, qırtlaq tam bağlanmadan icra edilməlidir. Uşaqlarda anatomik xüsusiyyətlərə görə klassik konikotomiya tövsiyə olunmadığı üçün intubasiya alınmadığı hallarda alternativ olaraq iynə konikotomiyası və ya təcrübəli mütəxəssis tərəfindən təcili traxeostomiya aparılır."
+    q: "Kvinke ödemi qeyd edilirsə tənəffüs yollarının keçiriciliyi hansı metodla bərpa olunmalıdır?",
+    short: "Dərhal adrenalin İM + GKS + antihistamin + 100% O2 → erkən endotraxeal intubasiya → mümkün deyilsə təcili konikotomiya.",
+    long: "Kvinke ödemində dərhal bud nahiyəsinə 0,3–0,5 ml (0,1%) adrenalin İM, İV qlükokortikoidlər (prednizolon/deksametazon), antihistamin (suprastin) və 100% O2 verilir. Stridor və səs batıqlığı artdıqda ödem səs yarığını bağlamazdan əvvəl kiçik diametrli boru ilə erkən endotraxeal intubasiya aparılır. Səs telləri görünmürsə və intubasiya alınmırsa, təcili konikotomiya, uzunmüddətli ödemdə isə traxeostomiya icra edilir."
   },
   {
     id: 24, topic: "İntensiv terapiya",
@@ -401,9 +401,9 @@ const CARDS = [
   },
   {
     id: 32, topic: "İntensiv terapiya",
-    q: "Opioidlə zəhərlənmədə reanimasiya fonunda qan dövranı bərpa olub, huş aydınlaşmayıb və tənəffüs bərpa olmayıb. Ehtimal edilən səbəb?",
-    short: "Hipoksik ensefalopatiya (beynin oksigen çatışmazlığına bağlı geri dönüşsüz zədələnməsi).",
-    long: "Opioid zəhərlənməsi ağır respirator depressiya və uzunmüddətli hipoksiya yaradır. Reanimasiya nəticəsində qan dövranı bərpa olunsa da, beynin oksigen çatışmazlığına bağlı zədələnməsi (hipoksik-işemik beyin zədəsi / postresüsitasiya ensefalopatiyası) geri dönüşsüz xarakter aldığı üçün xəstə komada qalır və spontan tənəffüs bərpa olunmur."
+    q: "Opioidlə zəhərlənmədə hansı klinik əlamətlər üstünlük təşkil edir?",
+    short: "Klassik triada: tənəffüs depressiyası (bradipnoe/apnoe), huşun pozulması (komaya qədər) və mioz («iynə ucu» bəbəklər). Antidot: nalokson.",
+    long: "Opioid zəhərlənməsi ölümün əsas səbəbi olan tənəffüs depressiyası (bradipnoe, apnoe), yuxululuqdan dərin komaya qədər huşun pozulması və kəskin mioz («iynə ucu» bəbəklər; ağır hipoksiyada midriaz) triadasi ilə xarakterizə olunur. Əlavə olaraq öskürək refleksinin itməsi, qusma, bradikardiya, hipotenziya, hipotermiya və sfinktor spazmı müşahidə edilir. Spesifik antidotu opioid antaqonisti olan naloksondur."
   },
   {
     id: 33, topic: "İntensiv terapiya",
@@ -425,9 +425,9 @@ const CARDS = [
   },
   {
     id: 36, topic: "İntensiv terapiya",
-    q: "Koma zamanı dəri isti, quru, Kussmaul tənəffüsü və SpO2 87% varsa nədən şübhələnmək və nə etmək lazımdır?",
-    short: "Diabetik ketoasidoz (DKA). Tədbirlər: oksigenasiya, hava yolunun qorunması, İV maye terapiyası, insulin infuziyası və kalium monitorinqi.",
-    long: "Ağır hiperosmolyarlıq və metabolik asidoz komaya, dehidratasiya isti və quru dəriyə, asidozun kompensasiyası isə dərin və sürətli Kussmaul tənəffüsünə səbəb olur. Təxirəsalınmaz olaraq SpO2 ≥92% olması üçün 100% O2 verilir, huş pozulduğu üçün intubasiya və mexaniki ventilyasiya aparılır, İV izotonik kristalloidlərlə (NaCl 0,9%) həcm bərpa edilir, insulin infuziyası qoşulur və kalium ilə turşu-qələvi balansı ciddi izlənilir."
+    q: "Koma zamanı dəri isti, quru, Kussmaul tənəffüsü, SpO2 — 87%, nəfəsində aseton iyi varsa nədən şübhələnmək və nə etmək lazımdır?",
+    short: "Diabetik ketoasidoz koması. Taktika: 100% O2 (lazımsa ASV) → 0,9% NaCl infuziyası → qısa təsirli insulin İV → KCl və pH < 7,0-da NaHCO3.",
+    long: "İnsulin defisiti nəticəsində keton cisimlərinin toplanması ağır dehidratasiya və Kussmaul tənəffüslü metabolik asidoz (diabetik ketoasidoz) yaradır. Təcili olaraq SpO2 87% olduğu üçün 100% O2 verilir (ehtiyac varsa intubasiya və ASV), 0,9%-li NaCl ilə rehidratasiyaya başlanır, beyin ödemi yaratmadan qlikemiyanı salmaq üçün qısa təsirli insulin İV yeridilir, kalium (KCl) və ağır asidozda (pH < 7,0) ehtiyatla NaHCO3 korreksiyası aparılır."
   },
   {
     id: 37, topic: "İntensiv terapiya",
@@ -457,9 +457,9 @@ const CARDS = [
   // REANİMATOLOGİYA (41-50)
   {
     id: 41, topic: "Reanimatologiya",
-    q: "Venaların kateterizasiyasının məqsədləri, ən çox istifadə olunan venalar və təhlükəsizlik prinsipləri?",
-    short: "Məqsəd: maye/dərman tətbiqi, CVP monitorinqi, dializ, qan analizi. Venalar: v. jugularis interna, v. subclavia, v. femoralis, periferik venalar. Təhlükəsizlik: steril texnika, USM, rentgen.",
-    long: "Venaların kateterizasiyası şoklarda həcm bərpası, inotrop/vazopressorların yeridilməsi, mərkəzi venoz təzyiqin (CVP) ölçülməsi, hemodializ və tez-tez qan nümunəsi götürülməsi üçün aparılır. CVP üçün ən ideal yol v. jugularis interna, uzunmüddətli və aşağı infeksiya riskli yol v. subclavia, təcili hallarda isə yüksək tromboz/infeksiya riskli v. femoralis istifadə olunur. Prosedur steril şəraitdə, ağırlaşmaları azaltmaq üçün USM yönləndirməsi altında aparılır və kateterin yeri ilə pnevmotoraks riski rentgenlə yoxlanır."
+    q: "Mərkəzi venaların kateterizasiyası",
+    short: "Məqsəd: MVT ölçülməsi, massiv infuziya, vazopressorlar. Venalar: v. subclavia, v. jugularis interna, v. femoralis. Üsul: Seldinger, aseptika, Trendelenburq, USM/rentgen.",
+    long: "Mərkəzi venoz yol uzunmüddətli giriş, MVT ölçülməsi, massiv infuziya, hiperosmolyar məhlul/vazopressor yeridilməsi və kardiostimulyasiya üçün v. subclavia, v. jugularis interna və ya v. femoralisə qoyulur. Prosedur Seldinger metodu ilə, ciddi aseptika, hava emboliyasına qarşı Trendelenburq vəziyyəti və USM nəzarəti altında icra edilir; kateterin yeri rentgen/EKQ ilə yoxlanır. Əsas ağırlaşmaları pnevmotoraks, hemotoraks, arteriya punksiyası, hava emboliyası, infeksiya və trombozdur."
   },
   {
     id: 42, topic: "Reanimatologiya",
@@ -517,7 +517,7 @@ const CARDS = [
   }
 ];
 
-const STORE_KEY = "reanimasiya_flashcards_50_antiloop_v1";
+const STORE_KEY = "reanimasiya_flashcards_50_antiloop_v3";
 const THEME_KEY = "reanimasiya_theme_v1";
 let progress = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
 let reviewCounter = Number(localStorage.getItem(STORE_KEY + "_counter") || "0");
